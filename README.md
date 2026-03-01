@@ -39,7 +39,6 @@
   <img src="https://img.shields.io/badge/API_Gateway-000000?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Eureka-0A66C2?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/REST-000000?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Microservices-000000?style=for-the-badge"/>
 </p>
@@ -57,7 +56,7 @@
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql"/>
   <img src="https://img.shields.io/badge/SQLServer-CC2927?style=for-the-badge&logo=microsoftsqlserver"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/Relational_Modeling-1E90FF?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/NoSQL-000000?style=for-the-badge"/>
 </p>
