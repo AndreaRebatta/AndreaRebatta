@@ -12,7 +12,7 @@
 ## 🧠 About Me
 
 💡 Apasionada por el desarrollo backend, arquitectura de software y calidad  
-🎓 Estudiante de **Computación e Informática**  
+🎓 Egresada de **Computación e Informática**  
 🚀 Enfocada en construir sistemas escalables con buenas prácticas  
 
 🔹 Actualmente desarrollando **arquitecturas de microservicios con Spring Boot**  
